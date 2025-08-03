@@ -1,0 +1,154 @@
+.header {
+  margin-top: 49px;
+  background-image: url("../assets/AboutHeadimg.png");
+  background-position: center center;
+  background-repeat: no-repeat;
+  background-size: cover;
+  height: 110vh;
+  width: 100%;
+}
+
+.headerImage {
+  margin-top: 100px;
+  gap: 10px;
+}
+
+.headerImage img {
+  width: 30px;
+  height: 30px;
+  padding: 7px;
+  background-color: white;
+  border-radius: 40%;
+}
+
+.headerText {
+  margin-top: 110px;
+}
+
+.headerText h1 {
+  font-family: "Poppins", sans-serif;
+  font-weight: 700;
+  font-style: italic;
+}
+
+.scrollHeadImg {
+  margin-top: 10px;
+  margin-left: 200px;
+}
+
+.whiteBoxShadow {
+  background-color: rgb(245, 239, 239);
+  box-shadow: 0 12px 30px rgba(101, 82, 82, 0.9);
+  padding: 20px;
+  max-width: 1000px;
+
+}
+.introSection {
+  position: relative;
+}
+
+.imageWrap {
+  position: relative;
+  z-index: 1;
+}
+
+.overlayBox {
+  position: absolute;
+  top: 50%;
+  left: 65%;
+  transform: translate(-50%, -50%);
+  background: white;
+  padding: 30px;
+  max-width: 40%;
+  width: 100%;
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.3);
+  z-index: 2;
+  text-align: center;
+}
+.col1{
+  width: 50%;
+}
+.colo{
+  background-color: #0B3C67;
+}
+
+
+
+/*  */
+
+
+
+.imageHoverBox {
+  position: relative;
+  width: 100%;
+  overflow: hidden;
+  border-radius: 10px;
+}
+
+.image {
+  width: 100%;
+  height: auto;
+  display: block;
+  transition: transform 0.3s ease;
+  border-radius: 10px;
+}
+
+.imageHoverBox:hover .image {
+  transform: scale(1.05);
+}
+
+.overlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: linear-gradient(135deg, #0B3C67, #35A7E6);
+  opacity: 0;
+  transition: opacity 0.4s ease;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  border-radius: 10px;
+}
+
+.imageHoverBox:hover .overlay {
+  opacity: 0.9;
+}
+
+.overlayText {
+  color: white;
+  font-size: 1.2rem;
+  font-weight: 600;
+  text-align: center;
+  padding: 10px;
+}
+
+/* Responsive (mobile): show box below image */
+@media (max-width: 768px) {
+  .overlayBox {
+    position: static;
+    transform: none;
+    margin-top: 20px;
+    box-shadow: none;
+    text-align: left;
+  }
+}
+
+@media (max-width: 575px) {
+  .scrollHeadImg {
+    display: none;
+  }
+}
+
+@media (max-width: 1200px) {
+ 
+ 
+}
+
+@media (min-width: 768px) {
+  
+  .whiteBoxShadow {
+    width: 400px;
+  }
+}

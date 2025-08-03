@@ -1,0 +1,73 @@
+.header {
+  margin-top: 49px;
+  background-image: url("../assets/blogsimg.png");
+  background-position: center center;
+  background-repeat: no-repeat;
+  background-size: cover;
+  height: 110vh;
+  width: 100%;
+}
+
+.headerImage {
+  margin-top: 100px;
+  gap: 10px;
+}
+
+.headerImage img {
+  width: 30px;
+  height: 30px;
+  padding: 7px;
+  background-color: white;
+  border-radius: 40%;
+}
+
+.headerText {
+  margin-top: 110px;
+}
+
+.headerText h1 {
+  font-family: "Poppins", sans-serif;
+  font-weight: 700;
+  font-style: italic;
+}
+
+.scrollHeadImg {
+  margin-top: 10px;
+  margin-left: 200px;
+}
+
+.whiteBoxShadow {
+  background-color: rgb(245, 239, 239);
+  box-shadow: 0 12px 30px rgba(101, 82, 82, 0.9);
+  padding: 20px;
+  max-width: 1000px;
+}
+
+.introSection {
+  position: relative;
+}
+
+.imageWrap {
+  position: relative;
+  z-index: 1;
+}
+
+.overlayBox {
+  position: absolute;
+  top: 50%;
+  left: 65%;
+  transform: translate(-50%, -50%);
+  background: white;
+  padding: 30px;
+  max-width: 40%;
+  width: 100%;
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.3);
+  z-index: 2;
+  text-align: start;
+}
+.overlayBox h1{
+    font-size: 19px;
+}
+.overlayBox p{
+    font-size: 13px;
+}

@@ -1,0 +1,28 @@
+.navbar-hidden {
+  transform: translateY(-100%);
+  transition: transform 0.3s ease-in-out;
+}
+
+
+.navbar-sticky {
+  position: fixed !important;
+  top: 0;
+  width: 100%;
+  z-index: 1000;
+  transition: background-color 0.3s ease-in-out;
+}
+.navbar {
+  z-index: 1050;
+  transition: transform 0.3s ease-in-out;
+}
+
+.custom-logo {
+  height: 50px;
+  width: auto;
+}
+
+@media (min-width: 992px) {
+  .custom-logo {
+    height: 40px;
+  }
+}

@@ -1,0 +1,28 @@
+.marginTop{
+    margin-top: 112px;
+}
+
+.leftContent{
+    padding-top: 90px;
+}
+
+.editProfileBorder{
+    width: 70%;
+    border: 3px black solid;
+    text-align: center;
+}
+
+@media (max-width:768px	) {
+.rightContent{
+padding-top: 90px;
+}
+.marginTop{
+    margin-top: 11px;
+} 
+.editProfileBorder{
+    width: 70%;
+    border: 3px black solid;
+    text-align: center;
+    margin-left: 72px;
+}   
+}

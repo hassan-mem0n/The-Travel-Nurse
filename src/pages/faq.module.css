@@ -1,0 +1,57 @@
+.faqSection{
+    margin-top: 12%;
+}
+.profileCard {
+    margin-top: 83px;
+    width: 500px;
+  border: 1px solid #ddd;
+  border-radius: 12px;
+  padding: 2rem;
+  background-color: #f9f9f9;
+  transition: box-shadow 0.3s ease;
+}
+
+.profileCard:hover {
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.1);
+}
+
+.heading {
+  color: #333;
+  margin: 1.5rem 0;
+  font-size: 1.8rem;
+  font-weight: 600;
+}
+
+.description {
+  font-size: 0.95rem;
+  color: #555;
+}
+
+.features {
+  padding-left: 1.2rem;
+  margin-bottom: 1rem;
+}
+
+.features li {
+  margin-bottom: 0.4rem;
+  list-style-type: disc;
+}
+
+.pricing {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-top: 1rem;
+}
+
+.priceText {
+  font-weight: bold;
+  font-size: 1.2rem;
+  color: #2a2a2a;
+}
+
+.priceText span {
+  font-size: 0.8rem;
+  color: #777;
+  margin-left: 4px;
+}

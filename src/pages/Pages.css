@@ -1,0 +1,115 @@
+@import url("https://fonts.googleapis.com/css2?family=Roboto&display=swap");
+.styles-font {
+  font-family: "Playwrite HU", sans-serif;
+  font-weight: 900;
+  font-size: 41px;
+}
+
+/* home section */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+.header {
+  background-image: url("../assets/Image.png");
+  background-position: center center;
+  background-repeat: no-repeat;
+  background-size: cover;
+  height: 110vh;
+  width: 100%;
+}
+.header-image {
+  margin-top: 100px;
+  gap: 10px;
+}
+.header-image img {
+  width: 30px;
+  height: 30px;
+  padding: 7px;
+  background-color: white;
+  border-radius: 40%;
+}
+.header-text {
+  margin-top: 110px;
+}
+.header-text h1 {
+  font-family: "Poppins", sans-serif;
+  font-weight: 700;
+  font-style: italic;
+}
+.scroll-head-img {
+  margin-top: 10px;
+  margin-left: 200px;
+}
+
+/* event section */
+.white-box-shadow {
+  background-color: rgb(245, 239, 239);
+  box-shadow: 0 12px 30px rgba(101, 82, 82, 0.9); /* بڑا سفید سایہ */
+  padding: 20px;
+  border-radius: 10px;
+}
+.event-h1 {
+  font-size: 66px;
+  font-family: "Poppins", sans-serif;
+  font-weight: 700;
+  font-style: italic;
+}
+
+/*home company section */
+.company-section {
+  background: linear-gradient(135deg, #0b3c67, #35a7e6),
+    url("../assets/image10.png") center center no-repeat;
+  background-size: cover;
+  background-blend-mode: overlay; /* Optional: For better visual blend */
+  height: 40vh;
+  margin-top: 40px;
+}
+
+.company-swiper-section {
+  margin-left: 180px;
+}
+/* small screen */
+@media (max-width: 575px) {
+  .scroll-head-img {
+    display: none;
+  }
+}
+
+@media (max-width: 1200px) {
+  .event-date h1 {
+    padding: 12px;
+    font-size: 20px;
+  }
+  .eventName h1 {
+    font-size: 20px;
+    padding: 1px;
+  }
+}
+
+/* midum size screen */
+@media (min-width: 768px) {
+  .p-head-text {
+    font-size: 12px;
+  }
+  .h1-head-text {
+    font-size: 32px;
+  }
+  .head-button a {
+    max-width: 100px;
+
+    font-size: 14px;
+  }
+  .white-box-shadow {
+    width: 400px;
+    background-color: rgb(245, 239, 239);
+    box-shadow: 0 12px 30px rgba(101, 82, 82, 0.9); /* بڑا سفید سایہ */
+    padding: 20px;
+    border-radius: 10px;
+  }
+  
+}
+
+/* lg device */
+

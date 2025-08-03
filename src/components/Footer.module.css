@@ -1,0 +1,23 @@
+.footer {
+  background-color: #0f2d63;
+  overflow-x: hidden; /* Prevents overflow on small screens */
+}
+
+/* White placeholder text */
+.whiteplaceholder::placeholder {
+  color: white;
+  opacity: 1;
+}
+.lastText{
+  display: flex;
+  justify-content: space-between;
+}
+/* Optional: responsive background image for mobile */
+@media (max-width: 576px) {
+  .footer {
+    background-image: url("/assets/Vector(2).png"); /* Only works if image is in public/assets */
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+  }
+}

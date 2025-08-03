@@ -1,0 +1,12 @@
+.joinImg {
+    width: 100%;
+    height: auto;
+    border-radius: 30px 0 40px 0;
+}
+.joinP{
+    font-size: 12px;
+}
+.JoinRow{
+    
+    margin-top: 10%;
+}
